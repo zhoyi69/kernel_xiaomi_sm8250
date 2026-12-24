@@ -3,7 +3,6 @@
 config DROIDSPACES
 	bool "Droidspaces container support"
 	depends on CGROUPS && NET && NETFILTER && IPV6
-	select SYSVIPC
 	select POSIX_MQUEUE
 	select NAMESPACES
 	select PID_NS
@@ -16,8 +15,6 @@ config DROIDSPACES
 	select BRIDGE_NETFILTER
 	select NF_TABLES
 	select NETFILTER_XT_MATCH_ADDRTYPE
-	select IP6_NF_NAT
-	select IP6_NF_TARGET_MASQUERADE
 	select MACVLAN
 	help
 	  Enable the kernel features the Droidspaces container runtime
